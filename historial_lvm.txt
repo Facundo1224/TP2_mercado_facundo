@@ -1,0 +1,55 @@
+    1  sudo fdisk -l
+    2  sudo fdisk /dev/sdd
+    3  free
+    4  free -h
+    5  sudo mkswap /dev/sdd1
+    6  free -h
+    7  sudo swapon /dev/sdd1
+    8  free -h
+    9  swapon -s
+   10  cat /proc/swaps
+   11  sudo fdisk /dev/sdc
+   12  help wipefs
+   13  info wipefs
+   14  sudo wipefs -a /dev/sdc1
+   15  sudo wipefs -a /dev/sdc2
+   16  sudo wipefs -a /dev/sdd2
+   17  sudo wipefs -a /dev/sdd3
+   18  sudo wipefs -a /dev/sdd5
+   19  sudo wipefs -a /dev/sdd6
+   20  sudo pvcreate /dev/sdd2 /dev/sdd3 /dev/sdd5 /dev/sdd6 /dev/sdc1 /dev/sdc2
+   21  pvs
+   22  sudo pvs
+   23  sudo vgcreate vg_datos /dev/sdc1 /dev/sdd2
+   24  sudo vgs
+   25  sudo pvs
+   26  sudo vgcreate vg_web /dev/sdc2
+   27  sudo pvs
+   28  sudo lvcreate -L 1G vg_web -n lv_web1
+   29  sudo lvcreate -L 512M vg_web -n lv_web2
+   30  sudo lvcreate -L 512M vg_web -n lv_web3
+   31  sudo lvs
+   32  sudo pvs
+   33  sudo fdisk -l
+   34  sudo mkfs.ext4 /dev/mapper/vg_web-lv_web1
+   35  sudo mkfs.ext4 /dev/mapper/vg_web-lv_web2
+   36  sudo mkfs.ext4 /dev/mapper/vg_web-lv_web3
+   37  sudo fdisk -l
+   38  git clone https://github.com/Facundo1224/TP2_mercado_facundo.git
+   39  sudo pvs > pvs.txt
+   40  sudo vgs > vgs.txt
+   41  sudo lvs > lvs.txt
+   42  history > historial_lvm.txt
+   43  git add .
+   44  git status
+   45  git clone
+   46  ls
+   47  cd home
+   48  cd $
+   49  git clone https://github.com/Facundo1224/TP2_mercado_facundo.git
+   50  ls
+   51  cd TP2_mercado_facundo
+   52  sudo pvs > pvs.txt
+   53  sudo vgs > vgs.txt
+   54  sudo lvs > lvs.txt
+   55  history > historial_lvm.txt
